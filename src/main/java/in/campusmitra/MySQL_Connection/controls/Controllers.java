@@ -20,4 +20,9 @@ public class Controllers {
     public String home(){
         return "ok";
     }
+
+    @GetMapping("/about")
+    public String about(){
+        return "hey! i'm About";
+    }
 }
